@@ -16,7 +16,7 @@
 ![Offline-first](https://img.shields.io/badge/offline--first-✓-2F6FDB)
 ![License](https://img.shields.io/badge/license-proprietary-lightgrey)
 
-Android: **closed testing on Google Play** · iOS: **tested on device, not yet on the App Store**
+Android: **[available on Google Play](https://play.google.com/store/apps/details?id=com.ludyshop.app)** · iOS: **tested on device, not yet on the App Store**
 
 </div>
 
